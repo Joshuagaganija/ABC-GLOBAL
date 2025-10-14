@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Assembly of Believers Church</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&amp;family=Poppins:wght@700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(calc(-350px * 3)); }
+        }
+        .animate-scroll {
+            animation: scroll 30s linear infinite;
+        }
+        @keyframes pulse-bright {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(255, 196, 0, 0.7);
+            }
+            50% {
+                transform: scale(1.05);
+                box-shadow: 0 0 10px 5px rgba(255, 196, 0, 0);
+            }
+        }
+        .animate-pulse-bright {
+            animation: pulse-bright 2.5s infinite;
+        }
+    </style>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#450693",
+                        "primary-hover": "#3a057d",
+                        "secondary": "#8C00FF",
+                        "accent": "#FFC400",
+                        "background-light": "#FDFBF8",
+                        "background-dark": "#1a1a1a",
+                        "text-light": "#333333",
+                        "text-dark": "#E5E7EB",
+                    },
+                    fontFamily: {
+                        "display": ["Montserrat", "sans-serif"],
+                        "headline": ["Poppins", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md">
+<div class="container mx-auto px-4">
+<div class="flex items-center justify-between whitespace-nowrap border-b border-gray-200 dark:border-gray-700 py-4">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 text-primary flex items-center justify-center">
+<svg class="w-8 h-8" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold tracking-wider text-primary">ABC GLOBAL</h2>
+</div>
+<nav class="hidden lg:flex items-center gap-8">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#about">About</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#leaders">Our Leaders</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#ministries">Ministries</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#sermons">Sermons</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#offerings">Offerings</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#contact">Contact</a>
+</nav>
+<div class="hidden lg:flex items-center gap-3">
+<a class="flex items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-sm font-bold tracking-wide hover:bg-primary-hover transition-colors" href="#">
+<span>Join Us</span>
+</a>
+<a class="flex items-center justify-center rounded-full h-10 px-6 bg-transparent border border-primary text-primary text-sm font-bold tracking-wide hover:bg-primary/10 transition-colors" href="#">
+<span>Watch Live</span>
+</a>
+</div>
+<button class="lg:hidden text-gray-700 dark:text-gray-300">
+<svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<section class="relative min-h-[85vh] flex items-center justify-center text-center bg-cover bg-center" style='background-image: linear-gradient(rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAoyJxtSaTcxXgjWHa2lfGYRB3evSBu_nLHn4kSOGTbW6DkzSI5DhJlqi9uXNRRG0BXorPy3jN9gp4xOnHz994D8VUK-0DJeNwL9bGrHF_YnkZv_rcXOO8ROMJ30F3oraYiHG9QwQ8LJlI8pmCWlE8FC8t_pqXnB2ctTyyu6l2tBRCKqrhzFnO9cWZuMNm3oPa4luJO_PhhYa4KgviyUcl85PAplKzn6o_NWGhUx6IhUmGE4VWUmYiWB86QOpf1Q6wQ8wxRM4SYPA");'>
+<div class="container mx-auto px-4 py-24 text-white">
+<h1 class="text-4xl md:text-6xl font-headline font-black tracking-tight mb-6 leading-tight">Welcome to Assembly of Believers Church</h1>
+<p class="text-lg md:text-xl max-w-3xl mx-auto mb-12 text-gray-200">A vibrant community dedicated to faith, fellowship, and finding your purpose.</p>
+<div class="flex flex-wrap gap-4 justify-center">
+<a class="flex items-center justify-center rounded-full h-16 px-12 bg-accent text-primary text-lg font-black tracking-wider hover:bg-yellow-300 transition-all duration-300 shadow-xl animate-pulse-bright hover:scale-105" href="#join-us">
+<span>JOIN US</span>
+</a>
+<a class="flex items-center justify-center rounded-full h-16 px-12 bg-white/10 text-white border border-white/30 text-lg font-bold tracking-wider hover:bg-white/20 transition-all duration-300 backdrop-blur-sm hover:scale-105" href="#sermons">
+<span>Watch Sermons</span>
+</a>
+</div>
+</div>
+</section>
+<div class="container mx-auto px-4 py-24 lg:py-32 space-y-24 lg:space-y-32">
+<section class="max-w-5xl mx-auto text-center" id="about">
+<h2 class="text-3xl lg:text-5xl font-bold font-headline tracking-tight text-primary mb-6">About ABC Global</h2>
+<p class="text-lg lg:text-xl text-gray-600 dark:text-gray-300 mb-16 max-w-3xl mx-auto">We are a Christ-centered, multicultural family committed to raising believers, shaping destinies, and impacting our world with the Gospel.</p>
+<div class="grid md:grid-cols-2 gap-10 lg:gap-16">
+<div class="bg-white dark:bg-background-dark/50 p-8 rounded-xl shadow-lg transition-shadow hover:shadow-xl text-center">
+<div class="flex flex-col items-center mb-4">
+<div class="w-20 h-20 rounded-full bg-secondary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary text-4xl">
+target
+</span>
+</div>
+<h3 class="text-2xl font-bold text-secondary mb-3">Our Mission</h3>
+</div>
+<p class="text-gray-600 dark:text-gray-300 leading-relaxed">To create a nurturing environment where faith is strengthened, purposes are discovered, and lives are transformed through worship, fellowship, and service.</p>
+</div>
+<div class="bg-white dark:bg-background-dark/50 p-8 rounded-xl shadow-lg transition-shadow hover:shadow-xl text-center">
+<div class="flex flex-col items-center mb-4">
+<div class="w-20 h-20 rounded-full bg-secondary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary text-4xl">
+visibility
+</span>
+</div>
+<h3 class="text-2xl font-bold text-secondary mb-3">Our Vision</h3>
+</div>
+<p class="text-gray-600 dark:text-gray-300 leading-relaxed">To cultivate a vibrant, global community of believers passionate about their spiritual growth, becoming beacons of hope and light in the world.</p>
+</div>
+</div>
+</section>
+<section id="leaders">
+<h2 class="text-3xl lg:text-5xl font-bold font-headline tracking-tight text-center text-primary mb-16">Meet Our Leaders</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
+<div class="group relative text-center">
+<div class="relative overflow-hidden rounded-xl shadow-lg">
+<img alt="Dr. Samuel Ademola" class="w-full h-auto object-cover aspect-[4/5] rounded-xl transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx9_4unOnzYrM0ww2ODApC_D_dbKUqB7yg_rlSJSuYdEwuFdhuOIP8r_VEnH7vW36y7_3x5h4oQERlrLuE1QGL2sAUOZpzt7VvJGDszIqw3Sl02liWH9PN62Zm6mt2TxNZgmqVbw-TEevBXPNHDZZEczkZZRDkLtB57uw-Agfye0WiqaEjAw0MvO538icHdEK20dv-6MW44DLpG4dsTlqhnttSP4d7GT-MgW2muxMj43it-SCZf2rlDhS-eTjfLwvS1YsdUMUtdw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6 text-white text-left">
+<h3 class="text-2xl font-bold">Bishop Dickson Kabigumila </h3>
+<p class="text-accent text-md font-medium">Senior Pastor</p>
+</div>
+<div class="absolute inset-0 p-6 bg-primary/90 text-white flex flex-col justify-center items-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-xl">
+<p class="text-sm leading-relaxed text-center">Bishop Dickson kabigumila is a passionate leader with over 20 years of experience in ministry, dedicated to teaching the Word and empowering believers.</p>
+</div>
+</div>
+</div>
+<div class="group relative text-center">
+<div class="relative overflow-hidden rounded-xl shadow-lg">
+<img alt="Pastor Grace Adebayo" class="w-full h-auto object-cover aspect-[4/5] rounded-xl transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7eWdif7giAmzcTfylZpboVl3nRP2uvYe_mkp2FbWTic11H6k1u8-WYTzkhxSocNDm2QE7bEkSp7diGcBk5muycH2x-1gbLRM1L82obKxZ3OnpIEQwGv-g9vaK_u5A1abQvWExZX2C5XpYWrRyxfw_DxWOiJj5oE5gdFEelWuEZJSQXyNMTuvzyV2bLThlxta292DZMmN01iQ3ZNTkeK0jNzH-A_JeNuuTyDAGjnFlUxUPckPTtPdUZimztKO3KOtxAQPaFyhZHA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6 text-white text-left">
+<h3 class="text-2xl font-bold">Pastor Grace Adebayo</h3>
+<p class="text-accent text-md font-medium">Associate Pastor</p>
+</div>
+<div class="absolute inset-0 p-6 bg-primary/90 text-white flex flex-col justify-center items-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-xl">
+<p class="text-sm leading-relaxed text-center">Pastor Grace is a dynamic speaker and mentor, with a heart for worship and community outreach. She champions our women's and youth ministries.</p>
+</div>
+</div>
+</div>
+<div class="group relative text-center">
+<div class="relative overflow-hidden rounded-xl shadow-lg">
+<img alt="Elder John Okoro" class="w-full h-auto object-cover aspect-[4/5] rounded-xl transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAG_kHpHEKOKxIeJWn8ePlUqP8Ri3DU8_bBdWG6NH1g254J_di1m2uNMDEhByfDcErQQ-XFc8TCvpNLv2YAndMtvl5qvpD0r4r77Iunt5lvqMS-1b1ltpMNVojDKIl0lKoQgbXJQ3cp0mnUkC7ZbbqolXJhvOMJU6FoiDtaN2HTRJ7Ci3ltoCiSkSrZcq97KyvYt7fl39LrM0s6YZ4MLnZS9uNvmzRUpKBpjcLVqijqmZcCwR83arvrvjgaYbnFlAnRQlMiZkpIoQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6 text-white text-left">
+<h3 class="text-2xl font-bold">Elder John Okoro</h3>
+<p class="text-accent text-md font-medium">Church Elder</p>
+</div>
+<div class="absolute inset-0 p-6 bg-primary/90 text-white flex flex-col justify-center items-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-xl">
+<p class="text-sm leading-relaxed text-center">Elder John brings wisdom and steadfast faith, guiding our church with prayer and counsel. He oversees our spiritual growth programs.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="ministries">
+<h2 class="text-3xl lg:text-5xl font-bold font-headline tracking-tight text-center text-primary mb-16">Our Ministries</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="group flex flex-col items-center p-8 text-center rounded-xl bg-white dark:bg-background-dark/50 shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
+<div class="h-24 w-24 bg-cover bg-center rounded-full mb-6 border-4 border-white dark:border-gray-800 shadow-md" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZT4a49EUjc-EWO1ZYXnSfeTlYr7esckMWgnPh3vNd-73vyfzHcdlN5ejhPdMAE8z6SvzTIZpOgm2iI9jBgkwMB7JYBr9B3Ozi7Nu-SqvMvkv0b7vcaL7bM9wFMBD0nnb8q-l7ntwvzaC_NXffiLzFOz6nBsMKz-aczT8jKW-ONY0_AZIzDv4ckNy0kvyBJNs5LsusYi4aXZ9jqysmeIFDb3e3uLE63gqIi0iOc4T4jRpVBNl2K7Qr_YvoBCRVpYjarhSDUsRXiA");'></div>
+<h3 class="text-xl font-bold text-secondary mb-2">Retreat Camps</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 flex-grow mb-4">Spiritual retreats for reflection, renewal, and growth.</p>
+<a class="mt-auto inline-block text-sm font-semibold text-primary hover:text-primary-hover transition-colors" href="#">View More</a>
+</div>
+<div class="group flex flex-col items-center p-8 text-center rounded-xl bg-white dark:bg-background-dark/50 shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
+<div class="h-24 w-24 bg-cover bg-center rounded-full mb-6 border-4 border-white dark:border-gray-800 shadow-md" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB8PeS34LLanRfoTXbJclsyZJK02OUMgJRJC-rs3GObcBe401jNjKTUPEOikfwZhSc8V-YyyOUks27UUpkR5HPt2dRktuZE99O6Da2E1IU04MC72XW76jOvfOpK7YOH98POt3yvPSO_GZV5ndJOLLT2jnmEDVepG6GPVLdiXQ-Wz9Eeq-8J55trgWYJ5J3iCDMqwjaft64X1DD0IOFI6ZTK3_Mgm0jhWX8I9__oFD9i202LR-6K1KQjNXyfEEWbp_lwpQAThOyDOw");'></div>
+<h3 class="text-xl font-bold text-secondary mb-2">Destiny Shaping</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 flex-grow mb-4">Empowering believers to discover and fulfill their divine purpose.</p>
+<a class="mt-auto inline-block text-sm font-semibold text-primary hover:text-primary-hover transition-colors" href="#">View More</a>
+</div>
+<div class="group flex flex-col items-center p-8 text-center rounded-xl bg-white dark:bg-background-dark/50 shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
+<div class="h-24 w-24 bg-cover bg-center rounded-full mb-6 border-4 border-white dark:border-gray-800 shadow-md" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBVO2kmrzy6v3SrxakLrfhTQR3iqgBsV15hONHTepp2_tW5N5Ews1w1719tRDtCVtN3u4eceWJsSl-NFyQ55ZSQ-7xVExcff8Smrm_mCBdisszgq5a-cb4c-OVCggqMr-6sy_isldhH7hme6ghGR0LnlF81LTXN2yaxm86K5jX1dNq-sCtE2Fn6L-5S0x8h4jKX5hkCx5V0LPr5ByPeTm2Umu-o1wMoT3-xAgLl-T2TEkrR1XLil_NXH2Sm7Rod0IK4f7r1WNDTqg");'></div>
+<h3 class="text-xl font-bold text-secondary mb-2">Ministers Training</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 flex-grow mb-4">Equipping and raising leaders for the work of the ministry.</p>
+<a class="mt-auto inline-block text-sm font-semibold text-primary hover:text-primary-hover transition-colors" href="#">View More</a>
+</div>
+<div class="group flex flex-col items-center p-8 text-center rounded-xl bg-white dark:bg-background-dark/50 shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
+<div class="h-24 w-24 bg-cover bg-center rounded-full mb-6 border-4 border-white dark:border-gray-800 shadow-md" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBUCgkqI9ramCbBsLLVeddIkve_1qqr1GrhfUzxGlD66DDOZLhGmJQ9mHUaC7epC_XNKcdAUDh5aP3Ri3eXprQRIXgcuG95ptXIAQkvieSdWrrPlNVka_qg1BqVsHVoSayRnzJcXRQKZOf7hhtXPJ0XRu-IM4HQxULW-DAAp3lMRike2IeyvtZkUicAJwHk0ZUJNJe7u31wF0HkI1wnCgfNxd3hYo3t3oZvHJXWfyJQe6c6QzolvWAbL8MBLN6KVe4ksR5zFN8p3w");'></div>
+<h3 class="text-xl font-bold text-secondary mb-2">Business School</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 flex-grow mb-4">Fostering entrepreneurship with kingdom principles.</p>
+<a class="mt-auto inline-block text-sm font-semibold text-primary hover:text-primary-hover transition-colors" href="#">View More</a>
+</div>
+</div>
+</section>
+<section id="sermons">
+<div class="text-center mb-16">
+<h2 class="text-3xl lg:text-5xl font-bold font-headline tracking-tight text-primary">Featured Sermons</h2>
+<p class="text-lg lg:text-xl text-gray-600 dark:text-gray-300 mt-4">Get inspired by our recent messages</p>
+</div>
+<div class="relative w-full overflow-hidden group">
+<div class="flex animate-scroll hover:[animation-play-state:paused] w-max">
+<div :key="i" class="w-[350px] mx-4 flex-shrink-0" v-for="i in 6">
+<div class="bg-white dark:bg-background-dark/50 rounded-xl shadow-lg overflow-hidden transition-shadow hover:shadow-2xl">
+<div class="h-52 bg-cover bg-center relative" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDKMjF0sNP6BUEGB0s3ltxC92FsibFPDxAT790ulYEEF8sFDLFZa2BxKHDDFMo8ofMXjA0psg6tBxfAiCv7SKkJKslrGni4YDurPiP8GSuQrfJvD48SK8AaCJldrAGvcH3LXENAxed_ssd7tBqzobKdgYS25WUArS6ckM_Jv8_xZ9RAEiYg_-535ueQei1ex9jkmnQeOELmXgAylComMVthr3EGbM2xlJqOQxs1ysKTKrIedBOz-dKf7PHmyLMoxh3cH7VEzR0xlw");'>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+<a class="w-16 h-16 rounded-full bg-secondary/80 flex items-center justify-center text-white transform scale-0 group-hover:scale-100 transition-transform duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined text-4xl">play_arrow</span>
+</a>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-gray-800 dark:text-white mb-2">The Power of Faith</h3>
+<p class="text-primary font-semibold mb-1">Pastor Michael</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">March 17, 2024</p>
+</div>
+</div>
+</div>
+<div class="w-[350px] mx-4 flex-shrink-0">
+<div class="bg-white dark:bg-background-dark/50 rounded-xl shadow-lg overflow-hidden transition-shadow hover:shadow-2xl">
+<div class="h-52 bg-cover bg-center relative" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB8PeS34LLanRfoTXbJclsyZJK02OUMgJRJC-rs3GObcBe401jNjKTUPEOikfwZhSc8V-YyyOUks27UUpkR5HPt2dRktuZE99O6Da2E1IU04MC72XW76jOvfOpK7YOH98POt3yvPSO_GZV5ndJOLLT2jnmEDVepG6GPVLdiXQ-Wz9Eeq-8J55trgWYJ5J3iCDMqwjaft64X1DD0IOFI6ZTK3_Mgm0jhWX8I9__oFD9i202LR-6K1KQjNXyfEEWbp_lwpQAThOyDOw");'>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+<a class="w-16 h-16 rounded-full bg-secondary/80 flex items-center justify-center text-white transform scale-0 group-hover:scale-100 transition-transform duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined text-4xl">play_arrow</span>
+</a>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-gray-800 dark:text-white mb-2">Living a Life of Purpose</h3>
+<p class="text-primary font-semibold mb-1">Pastor Sarah</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">March 10, 2024</p>
+</div>
+</div>
+</div>
+<div class="w-[350px] mx-4 flex-shrink-0">
+<div class="bg-white dark:bg-background-dark/50 rounded-xl shadow-lg overflow-hidden transition-shadow hover:shadow-2xl">
+<div class="h-52 bg-cover bg-center relative" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZT4a49EUjc-EWO1ZYXnSfeTlYr7esckMWgnPh3vNd-73vyfzHcdlN5ejhPdMAE8z6SvzTIZpOgm2iI9jBgkwMB7JYBr9B3Ozi7Nu-SqvMvkv0b7vcaL7bM9wFMBD0nnb8q-l7ntwvzaC_NXffiLzFOz6nBsMKz-aczT8jKW-ONY0_AZIzDv4ckNy0kvyBJNs5LsusYi4aXZ9jqysmeIFDb3e3uLE63gqIi0iOc4T4jRpVBNl2K7Qr_YvoBCRVpYjarhSDUsRXiA");'>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+<a class="w-16 h-16 rounded-full bg-secondary/80 flex items-center justify-center text-white transform scale-0 group-hover:scale-100 transition-transform duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined text-4xl">play_arrow</span>
+</a>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-gray-800 dark:text-white mb-2">Unfailing Love</h3>
+<p class="text-primary font-semibold mb-1">Pastor David</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">March 3, 2024</p>
+</div>
+</div>
+</div>
+<div class="w-[350px] mx-4 flex-shrink-0">
+<div class="bg-white dark:bg-background-dark/50 rounded-xl shadow-lg overflow-hidden transition-shadow hover:shadow-2xl">
+<div class="h-52 bg-cover bg-center relative" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDKMjF0sNP6BUEGB0s3ltxC92FsibFPDxAT790ulYEEF8sFDLFZa2BxKHDDFMo8ofMXjA0psg6tBxfAiCv7SKkJKslrGni4YDurPiP8GSuQrfJvD48SK8AaCJldrAGvcH3LXENAxed_ssd7tBqzobKdgYS25WUArS6ckM_Jv8_xZ9RAEiYg_-535ueQei1ex9jkmnQeOELmXgAylComMVthr3EGbM2xlJqOQxs1ysKTKrIedBOz-dKf7PHmyLMoxh3cH7VEzR0xlw");'>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+<a class="w-16 h-16 rounded-full bg-secondary/80 flex items-center justify-center text-white transform scale-0 group-hover:scale-100 transition-transform duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined text-4xl">play_arrow</span>
+</a>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-gray-800 dark:text-white mb-2">Grace Abounds</h3>
+<p class="text-primary font-semibold mb-1">Dr. Samuel Ademola</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">February 25, 2024</p>
+</div>
+</div>
+</div>
+<div class="w-[350px] mx-4 flex-shrink-0">
+<div class="bg-white dark:bg-background-dark/50 rounded-xl shadow-lg overflow-hidden transition-shadow hover:shadow-2xl">
+<div class="h-52 bg-cover bg-center relative" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB8PeS34LLanRfoTXbJclsyZJK02OUMgJRJC-rs3GObcBe401jNjKTUPEOikfwZhSc8V-YyyOUks27UUpkR5HPt2dRktuZE99O6Da2E1IU04MC72XW76jOvfOpK7YOH98POt3yvPSO_GZV5ndJOLLT2jnmEDVepG6GPVLdiXQ-Wz9Eeq-8J55trgWYJ5J3iCDMqwjaft64X1DD0IOFI6ZTK3_Mgm0jhWX8I9__oFD9i202LR-6K1KQjNXyfEEWbp_lwpQAThOyDOw");'>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+<a class="w-16 h-16 rounded-full bg-secondary/80 flex items-center justify-center text-white transform scale-0 group-hover:scale-100 transition-transform duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined text-4xl">play_arrow</span>
+</a>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-gray-800 dark:text-white mb-2">Walking in Victory</h3>
+<p class="text-primary font-semibold mb-1">Pastor Grace Adebayo</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">February 18, 2024</p>
+</div>
+</div>
+</div>
+<div class="w-[350px] mx-4 flex-shrink-0">
+<div class="bg-white dark:bg-background-dark/50 rounded-xl shadow-lg overflow-hidden transition-shadow hover:shadow-2xl">
+<div class="h-52 bg-cover bg-center relative" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZT4a49EUjc-EWO1ZYXnSfeTlYr7esckMWgnPh3vNd-73vyfzHcdlN5ejhPdMAE8z6SvzTIZpOgm2iI9jBgkwMB7JYBr9B3Ozi7Nu-SqvMvkv0b7vcaL7bM9wFMBD0nnb8q-l7ntwvzaC_NXffiLzFOz6nBsMKz-aczT8jKW-ONY0_AZIzDv4ckNy0kvyBJNs5LsusYi4aXZ9jqysmeIFDb3e3uLE63gqIi0iOc4T4jRpVBNl2K7Qr_YvoBCRVpYjarhSDUsRXiA");'>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+<a class="w-16 h-16 rounded-full bg-secondary/80 flex items-center justify-center text-white transform scale-0 group-hover:scale-100 transition-transform duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined text-4xl">play_arrow</span>
+</a>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-gray-800 dark:text-white mb-2">The Heart of a Worshipper</h3>
+<p class="text-primary font-semibold mb-1">Elder John Okoro</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">February 11, 2024</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-16 text-center">
+<a class="inline-flex items-center justify-center rounded-full h-14 px-10 bg-transparent border-2 border-primary text-primary text-base font-bold tracking-wide hover:bg-primary/10 transition-colors" href="#">
+<span>View All Sermons</span>
+</a>
+</div>
+</section>
+<section class="text-center max-w-4xl mx-auto" id="offerings">
+<h2 class="text-3xl lg:text-5xl font-bold font-headline tracking-tight text-primary mb-6">Support Our Mission</h2>
+<p class="text-lg text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">"Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion, for God loves a cheerful giver." - 2 Corinthians 9:7</p>
+<p class="text-lg text-gray-600 dark:text-gray-300 mb-10 leading-relaxed">Your generous giving enables us to continue our work in the community and spread the Gospel. Thank you for partnering with us.</p>
+<div class="flex flex-wrap gap-4 justify-center">
+<a class="flex items-center justify-center rounded-full h-14 px-10 bg-primary text-white text-base font-bold tracking-wide hover:bg-primary-hover transition-colors shadow-lg" href="#">
+<span>Give Now</span>
+</a>
+</div>
+</section>
+<section class="relative overflow-hidden" id="contact">
+<div class="absolute inset-0">
+<img alt="Church interior background" class="w-full h-full object-cover opacity-10 dark:opacity-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAthU3E8nFj-qry3BNZdIWxp-irbuCTPRvY4mcJIJZBOJvaLlQBPTzy1jf1Mume2YoYxe6sTazcaDDM6WGr5Q99m0uB7_CcUlrEw9_L8ZAx7zorH3mtQncpR2zU2YRW9H4iTQ5XK1KwVDVSyI2cOwXGP7GBjt1BkyZWd6MoxI1HLNgtthSOaLrKImbCd47bbXJqE-Zrfgk3dhSp_J2QxRfLmRuwq6GiSDHY1B177WIb0SfPl3iZ6KhOu75MxJuXS6UduXRVzsmX8g"/>
+</div>
+<div class="relative container mx-auto px-4">
+<div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+<div class="space-y-10">
+<div class="text-center lg:text-left">
+<h2 class="text-3xl lg:text-5xl font-bold font-headline tracking-tight text-primary mb-6">Get in Touch</h2>
+<p class="text-lg text-gray-600 dark:text-gray-300 mb-12 leading-relaxed">We're here to answer your questions, pray for you, and welcome you into our community. Reach out to us!</p>
+<div class="space-y-8">
+<div class="flex items-start gap-5">
+<span class="material-symbols-outlined text-secondary text-3xl mt-1">location_on</span>
+<div>
+<h3 class="text-lg font-bold text-secondary">Visit Us</h3>
+<p class="text-gray-600 dark:text-gray-300">123 Faith Avenue, Harmony City, CA 91234</p>
+</div>
+</div>
+<div class="flex items-start gap-5">
+<span class="material-symbols-outlined text-secondary text-3xl mt-1">call</span>
+<div>
+<h3 class="text-lg font-bold text-secondary">Call Us</h3>
+<p class="text-gray-600 dark:text-gray-300">(123) 456-7890</p>
+</div>
+</div>
+<div class="flex items-start gap-5">
+<span class="material-symbols-outlined text-secondary text-3xl mt-1">email</span>
+<div>
+<h3 class="text-lg font-bold text-secondary">Email Us</h3>
+<p class="text-gray-600 dark:text-gray-300">connect@abcglobal.org</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark/80 backdrop-blur-sm p-8 lg:p-12 rounded-xl shadow-2xl">
+<h3 class="text-2xl lg:text-3xl font-bold tracking-tight text-center text-primary mb-8">Send a Message</h3>
+<form class="space-y-6">
+<div>
+<label class="text-sm font-medium sr-only" for="name">Your Name</label>
+<input class="form-input w-full rounded-lg border-gray-300 dark:border-gray-600 bg-background-light dark:bg-gray-700/50 focus:ring-primary focus:border-primary placeholder-gray-500 dark:placeholder-gray-400 py-3 px-4 text-base" id="name" placeholder="Your Name" type="text"/>
+</div>
+<div>
+<label class="text-sm font-medium sr-only" for="email">Your Email</label>
+<input class="form-input w-full rounded-lg border-gray-300 dark:border-gray-600 bg-background-light dark:bg-gray-700/50 focus:ring-primary focus:border-primary placeholder-gray-500 dark:placeholder-gray-400 py-3 px-4 text-base" id="email" placeholder="Your Email" type="email"/>
+</div>
+<div>
+<label class="text-sm font-medium sr-only" for="message">Your Message</label>
+<textarea class="form-textarea w-full rounded-lg border-gray-300 dark:border-gray-600 bg-background-light dark:bg-gray-700/50 focus:ring-primary focus:border-primary placeholder-gray-500 dark:placeholder-gray-400 py-3 px-4 text-base" id="message" placeholder="Your Message" rows="5"></textarea>
+</div>
+<button class="w-full flex items-center justify-center rounded-full h-14 px-6 bg-accent text-primary text-base font-bold tracking-wider hover:bg-yellow-300 transition-colors shadow-lg hover:shadow-xl" type="submit">
+<span>Send Message</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</div>
+<section class="bg-secondary/5 dark:bg-secondary/10 py-24">
+<div class="container mx-auto px-4 text-center">
+<h2 class="text-3xl lg:text-5xl font-bold font-headline tracking-tight text-primary dark:text-white mb-6">Become a Member of ABC Global</h2>
+<p class="text-lg text-gray-600 dark:text-gray-300 max-w-3xl mx-auto mb-10">ABC Global is a family of churches. Find a location near you and get connected.</p>
+<a class="inline-flex items-center justify-center rounded-full h-14 px-10 bg-primary text-white text-base font-bold tracking-wide hover:bg-primary-hover transition-colors shadow-lg hover:shadow-xl" href="#">
+<span>Discover Our Churches</span>
+<span class="material-symbols-outlined ml-2">
+arrow_forward
+</span>
+</a>
+</div>
+</section>
+</main>
+<footer class="bg-primary/95 dark:bg-gray-900 text-gray-300 relative">
+<div class="container mx-auto px-4 py-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="md:col-span-1">
+<div class="flex items-center gap-3 mb-6">
+<div class="h-10 w-10 text-accent flex items-center justify-center">
+<svg class="w-8 h-8" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold tracking-wider text-white">ABC GLOBAL</h2>
+</div>
+<p class="text-sm text-gray-400 mb-8">A place to belong, believe, and become.</p>
+<div class="flex space-x-4">
+<a class="text-gray-400 hover:text-white transition-colors" href="https://facebook.com/abcglobal" target="_blank">
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.891h-2.33V21.88A9.952 9.952 0 0 0 22 12z"></path></svg>
+</a>
+<a class="text-gray-400 hover:text-white transition-colors" href="https://instagram.com/abcglobal" target="_blank">
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.85s-.011 3.584-.069 4.85c-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.584-.012-4.85-.07c-3.252-.148-4.771-1.691-4.919-4.919-.058-1.265-.069-1.645-.069-4.85s.011-3.584.069-4.85c.149-3.225 1.664-4.771 4.919-4.919C8.416 2.175 8.796 2.163 12 2.163m0-1.802C8.72.361 8.333.35 4.85.35c-3.51 0-5.053.15-6.837 1.933C-3.693 3.99-3.843 5.534-3.903 9.043c-0.06 3.486-0.07 3.873-0.07 7.35s0.01 3.864 0.07 7.35c0.06 3.51 0.21 5.053 1.993 6.837 1.783 1.783 3.327 1.933 6.837 1.993c3.486 0.06 3.873 0.07 7.35 0.07s3.864-0.01 7.35-0.07c3.51-0.06 5.053-0.21 6.837-1.993c1.783-1.783 1.933-3.327 1.993-6.837c0.06-3.486 0.07-3.873 0.07-7.35s-0.01-3.864-0.07-7.35c-0.06-3.51-0.21-5.053-1.993-6.837C20.466 .21 18.923.06 15.413 0c-3.486-.06-3.873-.07-7.35-.07H12zM12 6.837a5.163 5.163 0 1 0 0 10.326A5.163 5.163 0 0 0 12 6.837zm0 8.528a3.363 3.363 0 1 1 0-6.726 3.363 3.363 0 0 1 0 6.726zM18.825 5.568a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"></path></svg>
+</a>
+<a class="text-gray-400 hover:text-white transition-colors" href="https://tiktok.com/@abcglobal" target="_blank">
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-2.43.05-4.85-.38-6.75-1.77-1.02-.74-1.87-1.68-2.6-2.71-1.02-1.52-1.56-3.22-1.56-4.97-.01-2.09.34-4.17 1.11-6.12.84-2.16 2.21-4.06 4.19-5.32 2.34-1.52 5.24-1.98 7.94-1.3zM10.02 7.18c.28-2.33-1.63-4.22-3.95-4.04-1.5.12-2.73 1.15-3.23 2.52-.39 1.08-.49 2.27-.22 3.36.29 1.19.98 2.24 2.01 2.87.97.58 2.11.83 3.23.63.81-.14 1.58-.51 2.2-1.09.58-.53.97-1.22 1.13-1.98.09-.46.12-.93.12-1.4v-.01z"></path></svg>
+</a>
+<a class="text-gray-400 hover:text-white transition-colors" href="https://youtube.com/abcglobal" target="_blank">
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+</a>
+</div>
+</div>
+<div class="md:col-span-1">
+<h4 class="text-lg font-semibold text-white mb-6 tracking-wider">Quick Links</h4>
+<ul class="space-y-3">
+<li><a class="text-gray-400 hover:text-white transition-colors" href="#About">About Us</a></li>
+<li><a class="text-gray-400 hover:text-white transition-colors" href="#sermons">Sermons</a></li>
+<li><a class="text-gray-400 hover:text-white transition-colors" href="#ministries">Ministries</a></li>
+<li><a class="text-gray-400 hover:text-white transition-colors" href="#events">Events</a></li>
+<li><a class="text-gray-400 hover:text-white transition-colors" href="#contact">Contact</a></li>
+</ul>
+</div>
+<div class="md:col-span-2">
+<h4 class="text-lg font-semibold text-white mb-6 tracking-wider">Subscribe to our Newsletter</h4>
+<p class="text-sm text-gray-400 mb-6">Stay updated with our latest news, events, and sermon series. Join our mailing list.</p>
+<form class="flex flex-col sm:flex-row gap-2">
+<input class="form-input w-full rounded-md border-gray-600 bg-gray-800 text-white placeholder-gray-500 focus:ring-accent focus:border-accent" placeholder="Enter your email" type="email"/>
+<button class="flex-shrink-0 flex items-center justify-center rounded-md h-11 px-6 bg-accent text-primary text-sm font-bold tracking-wide hover:bg-yellow-300 transition-colors" type="submit">
+<span>Subscribe</span>
+</button>
+</form>
+</div>
+</div>
+<div class="mt-16 border-t border-gray-700 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+<p class="text-sm text-gray-500">© 2024 Assembly of Believers Church. All Rights Reserved.</p>
+<a class="w-10 h-10 rounded-full bg-secondary/20 hover:bg-secondary/40 flex items-center justify-center text-secondary hover:text-white transition-colors" href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">
+<span class="material-symbols-outlined">
+arrow_upward
+</span>
+</a>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>
